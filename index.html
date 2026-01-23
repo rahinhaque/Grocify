@@ -90,13 +90,35 @@
         </div>
       </nav>
 
-      <div class="text-white mt-48 container mx-auto flex flex-col items-baseline  ">
+      <div
+        class="text-white mt-24 md:mt-48 container mx-auto flex flex-col items-center md:items-start px-4 md:px-0"
+      >
         <h1
-          class=" text-6xl font-semibold leading-relaxed"
+          class="text-4xl md:text-6xl font-semibold leading-tight md:leading-relaxed text-center md:text-left"
         >
-          <span class="text-yellow-200">Groceries</span><br />Delivery in <br> 15 mins
+          <span class="text-yellow-200 hover:text-yellow-500 transition duration-300 cursor-default">Groceries</span><br />Delivery in <br />
+          15 mins
         </h1>
-        <p>Groceries offers a large number of products,<br> including fresh products , meats , dairy , baked good and non-perishable items.</p>
+        <p class="mt-4 text-base md:text-lg text-center md:text-left max-w-2xl">
+          Groceries offers a large number of products,<br
+            class="hidden md:inline"
+          />
+          including fresh products, meats, dairy, baked goods, and
+          non-perishable items.
+        </p>
+
+        <div class="mt-8 flex gap-4">
+          <a
+            href="#"
+            class="bg-yellow-400 text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition duration-300"
+            >Shop Now</a
+          >
+          <a
+            href="#"
+            class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-black transition duration-300"
+            >Read More</a
+          >
+        </div>
       </div>
     </header>
   </body>
